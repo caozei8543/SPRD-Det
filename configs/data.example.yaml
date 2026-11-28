@@ -1,0 +1,6 @@
+# Supply class names in the exact ORIGINAL annotation-ID order. This is a schema example, not PCB-IND's class mapping.
+path: /absolute/path/to/converted_dataset
+train: images/train
+val: images/val
+test: images/test
+names: []  # REQUIRED: replace with the real ordered names from dataset metadata

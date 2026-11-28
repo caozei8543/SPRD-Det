@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+message: "For research using this reference implementation, cite the associated manuscript and record the actual repository commit."
+title: "SPRD-Det: manuscript-derived reference implementation"
+version: 0.2.1
+type: software
+authors:
+  - name: "SPRD-Det reference implementation contributors"
+preferred-citation:
+  type: unpublished
+  title: "Structure-to-Deviation Modeling for Lightweight PCB Defect Detection in Embedded AOI Systems"
+  authors:
+    - family-names: Bai
+      given-names: Shuchen
+    - family-names: Ren
+      given-names: Xiaofeng
+    - family-names: Cao
+      given-names: Tao
+    - family-names: Ren
+      given-names: Baojian
+    - family-names: Zhang
+      given-names: Zhengyang
+    - family-names: Zhang
+      given-names: Xinglin
+  notes: "Manuscript reference ERX-122442; no publication DOI or acceptance asserted."

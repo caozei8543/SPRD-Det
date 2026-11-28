@@ -1,0 +1,14 @@
+# Values reported in the revised manuscript; reference-only choices are documented.
+imgsz: 640
+batch: 32
+epochs: 300
+patience: 50
+lr: 0.01
+final_lr_factor: 0.01
+momentum: 0.937
+weight_decay: 0.0005
+warmup_epochs: 3
+mosaic: 1.0
+copy_paste: 0.3
+close_mosaic: 10
+workers: 4

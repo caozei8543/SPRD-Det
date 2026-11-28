@@ -1,0 +1,13 @@
+# Install torch/torchvision first using the matching PyTorch CUDA index.
+torch==2.5.1
+torchvision==0.20.1
+ultralytics==8.3.189
+ultralytics-thop==2.0.16
+numpy==1.26.4
+opencv-python==4.10.0.84
+PyYAML==6.0.2
+scipy==1.13.1
+matplotlib==3.9.4
+Pillow==11.1.0
+onnx==1.17.0
+pytest==8.3.5

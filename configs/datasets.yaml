@@ -1,0 +1,15 @@
+PCB-IND:
+  source: https://doi.org/10.5281/zenodo.19723114
+  archive: PCB-IND_v4.zip
+  nc: 8
+  splits: {train: 3833, val: 478, test: 478}
+  empty: {train: 127, val: 0, test: 0}
+  split_seed_reported: 1234
+HRIPCB:
+  source: https://doi.org/10.1049/joe.2019.1183
+  nc: 6
+  splits: {train: 1108, val: 139, test: 139}
+DeepPCB:
+  source: https://doi.org/10.48550/arXiv.1902.06197
+  nc: 6
+  splits: {train: 900, val: 100, test: 500}

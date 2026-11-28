@@ -1,0 +1,25 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+*.egg-info/
+.venv/
+data/
+runs/
+artifacts/
+*.pt
+*.onnx
+*.engine
+*.npz
+# Research records are kept private by default. Never force-add them accidentally.
+private_records/
+manifests/
+checkpoints/
+logs/
+*.pth
+*.ckpt
+*.safetensors
+*.log
+*.csv
+*.jsonl
+.env
+.env.*
